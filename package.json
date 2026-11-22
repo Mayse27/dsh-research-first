@@ -1,0 +1,43 @@
+{
+  "name": "dsh-research-first",
+  "version": "0.1.1",
+  "description": "Research-first assistant for DeepSeek Harness: nudges agents to investigate before editing, with domain-aware search for generation tasks",
+  "main": "lib/index.js",
+  "type": "module",
+  "scripts": {
+    "test": "node test.mjs",
+    "check": "node test.mjs && echo 'OK'"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "research",
+    "generation",
+    "stable-diffusion",
+    "comfyui"
+  ],
+  "author": "YG",
+  "license": "MIT",
+  "homepage": "https://github.com/outnever/dsh-research-first",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/outnever/dsh-research-first.git"
+  },
+  "bugs": {
+    "url": "https://github.com/outnever/dsh-research-first/issues"
+  },
+  "dsh": {
+    "bundle": true
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "files": [
+    "lib/",
+    "prompts/",
+    "cordis.patch.yml",
+    "test/",
+    "market/"
+  ]
+}
