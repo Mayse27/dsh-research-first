@@ -5,8 +5,8 @@
   "description": "轻量级「调查优先」助手：软引导 agent 先查再改，新增生成类任务（SD/ComfyUI/Qwen-Image/视频/音频/3D）的 GitHub 优先领域感知搜索，搜到资源后呈现给用户确认下载路径。零依赖、symlink 即装、可与 dsh-doublecheck/dsh-pain-point-check 叠加。",
   "author": "YG",
   "license": "MIT",
-  "homepage": "https://github.com/outnever/dsh-research-first",
-  "repository": "https://github.com/outnever/dsh-research-first",
+  "homepage": "https://github.com/Mayse27/dsh-research-first",
+  "repository": "https://github.com/Mayse27/dsh-research-first",
   "keywords": [
     "research",
     "generation",
@@ -25,7 +25,7 @@
     "maxVersion": "<0.3.0"
   },
   "install": {
-    "github": "outnever/dsh-research-first",
+    "github": "Mayse27/dsh-research-first",
     "npm": "dsh-research-first"
   },
   "configSchema": {
