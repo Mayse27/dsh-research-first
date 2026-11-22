@@ -70,7 +70,7 @@ LLM 编码的三大真实失效模式，会互相叠加：
 ### 方式一：官方推荐（需 pnpm）
 
 ```sh
-dsh plugin --profile web add github:outnever/dsh-research-first
+dsh plugin --profile web add github:Mayse27/dsh-research-first
 ```
 
 重启：
