@@ -1,0 +1,16 @@
+# dsh-research-first bundle patch
+# 将此文件合并到 profile 的 cordis.patch.yml，或通过 dsh plugin add 自动应用
+
+- insert:
+    - id: research-first
+      name: 'dsh-research-first'
+      config:
+        # intensity: remind        # remind | warn | block（默认 remind）
+        # failureThreshold: 2      # 连续失败触发社区提醒阈值
+        # injectNorm: true         # 注入调查规范到 systemPrompt
+        # detectBlocked: true      # 检测调查工具失败并提醒
+        # enableGenerationSearch: true  # 启用生成任务领域感知搜索
+        # generationSearchCooldownMs: 300000  # 同领域搜索建议冷却（毫秒）
+        # investigationTools:      # 自定义调查工具列表
+        # mutationTools:           # 自定义修改工具列表
+        # generationTools:         # 自定义生成工具列表（触发领域搜索）
