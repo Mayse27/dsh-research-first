@@ -1,0 +1,85 @@
+{
+  "name": "dsh-research-first",
+  "displayName": "Research-First Assistant (增强版：生成任务领域感知搜索)",
+  "version": "0.1.1",
+  "description": "轻量级「调查优先」助手：软引导 agent 先查再改，新增生成类任务（SD/ComfyUI/Qwen-Image/视频/音频/3D）的 GitHub 优先领域感知搜索，搜到资源后呈现给用户确认下载路径。零依赖、symlink 即装、可与 dsh-doublecheck/dsh-pain-point-check 叠加。",
+  "author": "YG",
+  "license": "MIT",
+  "homepage": "https://github.com/outnever/dsh-research-first",
+  "repository": "https://github.com/outnever/dsh-research-first",
+  "keywords": [
+    "research",
+    "generation",
+    "stable-diffusion",
+    "comfyui",
+    "qwen-image",
+    "video-generation",
+    "audio-generation",
+    "3d-generation",
+    "soft-nudge",
+    "domain-aware-search"
+  ],
+  "dsh": {
+    "bundle": true,
+    "minVersion": "0.1.6",
+    "maxVersion": "<0.3.0"
+  },
+  "install": {
+    "github": "outnever/dsh-research-first",
+    "npm": "dsh-research-first"
+  },
+  "configSchema": {
+    "intensity": {
+      "type": "string",
+      "enum": ["remind", "warn", "block"],
+      "default": "remind",
+      "description": "未调查就修改时的强度：remind=软提醒(默认) warn=挂审批 block=拒绝"
+    },
+    "failureThreshold": {
+      "type": "integer",
+      "minimum": 1,
+      "default": 2,
+      "description": "连续失败多少次触发社区提醒"
+    },
+    "injectNorm": {
+      "type": "boolean",
+      "default": true,
+      "description": "是否向 systemPrompt 注入调查规范语料"
+    },
+    "detectBlocked": {
+      "type": "boolean",
+      "default": true,
+      "description": "是否检测调查工具失败并提醒查证受阻"
+    },
+    "enableGenerationSearch": {
+      "type": "boolean",
+      "default": true,
+      "description": "是否启用生成任务领域感知搜索建议"
+    },
+    "generationSearchCooldownMs": {
+      "type": "integer",
+      "minimum": 0,
+      "default": 300000,
+      "description": "同领域搜索建议冷却时间(毫秒)，默认 5 分钟"
+    },
+    "investigationTools": {
+      "type": "array",
+      "items": { "type": "string" },
+      "default": ["read", "grep", "glob", "web_search", "read_image", "ask_user_question", "skill"],
+      "description": "计为'调查'的工具名列表"
+    },
+    "mutationTools": {
+      "type": "array",
+      "items": { "type": "string" },
+      "default": ["write", "edit", "bash", "pwsh", "str_replace_editor"],
+      "description": "计为'修改'的工具名列表"
+    },
+    "generationTools": {
+      "type": "array",
+      "items": { "type": "string" },
+      "default": ["qwen_generate_image", "qwen_image_batch", "sd_txt2img", "sd_img2img", "sd_inpaint", "h3_generate_video", "h3_film_create", "mcp__clawchat__capability"],
+      "description": "触发领域感知搜索的生成工具名列表"
+    }
+  },
+  "changelog": "0.1.1: 新增生成任务领域感知搜索（SD/ComfyUI/Qwen-Image/视频/音频/3D），自动构造 GitHub 优先搜索查询，呈现资源供用户确认下载；新增冷却去重、systemPrompt 注入生成任务规范、可配置 generationTools 列表。\n0.1.0: 初版，软引导调查优先、查证受阻提醒、连续失败社区提醒、systemPrompt 注入基础调查规范。"
+}
