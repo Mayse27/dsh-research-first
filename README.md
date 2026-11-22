@@ -72,7 +72,7 @@ They compose — use doublecheck for strict discipline, or this plugin for a lig
 ### Option 1: Official (recommended, needs pnpm)
 
 ```sh
-dsh plugin --profile web add github:outnever/dsh-research-first
+dsh plugin --profile web add github:Mayse27/dsh-research-first
 ```
 
 Restart:
