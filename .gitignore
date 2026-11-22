@@ -1,0 +1,9 @@
+node_modules/
+*.log
+.DS_Store
+*.tgz
+*.tar.gz
+coverage/
+.nyc_output/
+*.local.js
+*.local.ts
