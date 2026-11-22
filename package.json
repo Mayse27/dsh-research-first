@@ -5,8 +5,8 @@
   "main": "lib/index.js",
   "type": "module",
   "scripts": {
-    "test": "node test.mjs",
-    "check": "node test.mjs && echo 'OK'"
+    "test": "node test/smoke.mjs",
+    "check": "node test/smoke.mjs && echo 'OK'"
   },
   "keywords": [
     "dsh",
@@ -19,13 +19,13 @@
   ],
   "author": "YG",
   "license": "MIT",
-  "homepage": "https://github.com/outnever/dsh-research-first",
+  "homepage": "https://github.com/Mayse27/dsh-research-first",
   "repository": {
     "type": "git",
-    "url": "https://github.com/outnever/dsh-research-first.git"
+    "url": "https://github.com/Mayse27/dsh-research-first.git"
   },
   "bugs": {
-    "url": "https://github.com/outnever/dsh-research-first/issues"
+    "url": "https://github.com/Mayse27/dsh-research-first/issues"
   },
   "dsh": {
     "bundle": true
