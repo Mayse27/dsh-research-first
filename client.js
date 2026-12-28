@@ -293,6 +293,94 @@ window.__ModuleLoader__.load({
   .pai-info-label { flex-basis: auto; }
   .pai-action-hint { width: 100%; }
 }
+
+/* Personal AI visual pass: quiet ocean palette, clearer hierarchy, calmer surfaces. */
+.pai-root { --pai-blue:var(--dsw-alias-brand-primary,#2868a8); --pai-green:var(--dsw-alias-state-success-primary,#23866d); --pai-amber:var(--dsw-alias-state-warn-primary,#a96b20); --pai-rose:var(--dsw-alias-state-error-primary,#c64d61); max-width:940px; font-size:14.5px; line-height:1.68; padding-top:8px; }
+.pai-hero { padding:21px 24px; border-radius:18px; box-shadow:0 10px 30px -27px rgba(18,73,117,.45); }
+.pai-hero::before { background:radial-gradient(520px 190px at 0 0,rgba(75,159,205,.13),transparent 70%),radial-gradient(420px 180px at 100% 100%,rgba(115,184,190,.10),transparent 72%); }
+.pai-hero::after { border-color:rgba(76,151,182,.055); }
+.pai-logo { width:52px; height:52px; flex-basis:52px; border-radius:15px; box-shadow:0 7px 17px -12px rgba(12,65,111,.7); }
+.pai-eyebrow { font-size:11px; letter-spacing:.11em; margin-bottom:3px; }
+.pai-title { font-size:24px; letter-spacing:.01em; }
+.pai-subtitle { font-size:13.5px; }
+.pai-pill { height:26px; font-size:12px; font-weight:600; }
+.pai-stats { gap:9px; margin-top:10px; }
+.pai-stat { padding:11px 13px; gap:10px; border-radius:13px; box-shadow:none; }
+.pai-stat:hover { transform:translateY(-1px); box-shadow:0 7px 18px -17px rgba(20,70,105,.5); }
+.pai-stat-warm { background:color-mix(in srgb,var(--pai-amber) 7%,var(--pai-layer)); border-color:color-mix(in srgb,var(--pai-amber) 25%,var(--pai-border)); }
+.pai-stat-icon { width:33px; height:33px; flex-basis:33px; border-radius:10px; }
+.pai-stat-num { font-size:20px; }
+.pai-stat-label { font-size:12.2px; }
+.pai-toolbar { margin-top:15px; }
+.pai-tab { font-size:13.7px; padding:10px 12px 9px; }
+.pai-tab-active .pai-tab-count { background:color-mix(in srgb,var(--pai-blue) 13%,transparent); }
+.pai-pane { padding-top:13px; }
+.pai-card { padding:17px 19px 15px; border-radius:15px; box-shadow:0 5px 20px -20px rgba(18,66,104,.5); }
+.pai-card::before { width:3px; opacity:.72; }
+.pai-card-title { font-size:17px; line-height:1.5; }
+.pai-origin,.pai-action-hint,.pai-hero-meta { font-size:12.2px; }
+.pai-content { font-size:14.3px; line-height:1.78; }
+.pai-reason { font-size:13.2px; }
+.pai-diff-pane { padding:11px 13px; border-radius:10px; }
+.pai-diff-label { font-size:11.5px; }
+.pai-diff-title { font-size:13.7px; }
+.pai-diff-body { font-size:13.2px; }
+.pai-badge { height:24px; padding-inline:9px; font-size:11.7px; border-radius:7px; }
+.pai-chip { height:23px; font-size:11.8px; }
+.pai-btn { min-height:36px; height:36px; border-radius:9px; font-size:13.2px; }
+.pai-btn-primary { background:var(--pai-blue); box-shadow:0 5px 13px -10px color-mix(in srgb,var(--pai-blue) 80%,transparent); }
+.pai-btn-danger { background:#bd4358; box-shadow:0 5px 13px -10px rgba(189,67,88,.65); }
+.pai-empty { padding:36px 20px 38px; border-radius:15px; }
+.pai-empty-title { font-size:15.5px; }
+.pai-empty-desc { font-size:13.2px; }
+.pai-list-summary { font-size:13px; }
+.pai-search { height:37px; }
+.pai-search input { font-size:13.2px; }
+.pai-record { padding:15px 17px 14px; border-radius:13px; }
+.pai-record-title { font-size:15.2px; }
+.pai-record-body { font-size:14px; line-height:1.75; }
+.pai-record-right { font-size:12px; }
+.pai-text-btn { font-size:12.3px; }
+.pai-panel { padding:18px 19px; border-radius:15px; }
+.pai-panel-title { font-size:15.5px; }
+.pai-panel-desc { font-size:13px; }
+.pai-info-row { font-size:13.2px; }
+.pai-info-label { font-size:12.4px; }
+.pai-code { font-size:12.2px; }
+.pai-warn-box,.pai-notice,.pai-banner-warn { font-size:13px; }
+.pai-modal { border-radius:17px; }
+.pai-modal-title { font-size:19.5px; }
+.pai-modal-desc { font-size:13px; }
+.pai-field-label { font-size:12.8px; }
+.pai-field-hint { font-size:11.8px; }
+.pai-input,.pai-select,.pai-textarea { font-size:13.7px; }
+.pai-footer { font-size:11.8px; margin-top:16px; }
+.pai-cat-about { background:color-mix(in srgb,var(--pai-blue) 12%,transparent); color:var(--pai-blue); }
+.pai-cat-work { background:color-mix(in srgb,var(--pai-green) 12%,transparent); color:var(--pai-green); }
+.pai-cat-project { background:rgba(139,112,190,.13); color:#9875c5; }
+.pai-cat-recent { background:color-mix(in srgb,var(--pai-amber) 13%,transparent); color:var(--pai-amber); }
+.pai-cat-none { background:rgba(128,139,153,.13); color:var(--pai-text2); }
+.pai-badge-violet,.pai-bg-violet { color:#9875c5; }
+.pai-filter-chip.pai-filter-on { background:color-mix(in srgb,var(--pai-blue) 10%,var(--pai-layer)); border-color:color-mix(in srgb,var(--pai-blue) 34%,var(--pai-border)); }
+.pai-icon-btn { width:31px; height:31px; }
+@media (max-width:720px) { .pai-hero { padding:19px 18px; } .pai-stats { gap:8px; } }
+@media (max-width:560px) {
+ .pai-root { padding-top:2px; } .pai-hero { padding:17px 15px; border-radius:15px; }
+ .pai-hero-main { gap:12px; } .pai-logo { width:46px; height:46px; flex-basis:46px; border-radius:13px; }
+ .pai-title { font-size:22px; } .pai-subtitle { font-size:13px; }
+ .pai-stats { gap:7px; } .pai-stat { padding:10px; gap:8px; }
+ .pai-stat-icon { width:30px; height:30px; flex-basis:30px; }
+ .pai-stat-num { font-size:19px; } .pai-stat-label { font-size:11.8px; }
+ .pai-toolbar { gap:7px; } .pai-tabs { width:100%; overflow-x:auto; scrollbar-width:none; }
+ .pai-tabs::-webkit-scrollbar { display:none; } .pai-tab { flex:0 0 auto; }
+ .pai-toolbar-actions { width:100%; justify-content:flex-end; padding-bottom:7px; }
+ .pai-add-btn,.pai-refresh { margin-bottom:0; } .pai-card { padding:15px 14px 13px; }
+ .pai-card-actions { align-items:stretch; } .pai-action-buttons { width:100%; margin-left:0; }
+ .pai-action-buttons .pai-btn { flex:1; padding-inline:9px; }
+ .pai-record { padding:13px 13px 12px; } .pai-record-right { width:100%; justify-content:flex-end; }
+ .pai-panel { padding:15px 14px; }
+}
+
 `;
 
     if (typeof document !== 'undefined' && !document.getElementById('pai-settings-style')) {
@@ -312,6 +400,7 @@ window.__ModuleLoader__.load({
       search: ['M21 21l-4.3-4.3', 'M19 11a8 8 0 1 1-16 0 8 8 0 0 1 16 0Z'],
       refresh: ['M21 12a9 9 0 0 1-15 6.7L3 16M3 12a9 9 0 0 1 15-6.7L21 8M21 3v5h-5M3 21v-5h5'],
       folder: ['M3 7a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z'],
+      tag: ['M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V4h9l8.6 8.6a.6.6 0 0 1 0 .8Z','M7.5 8.5h.01'],
       download: ['M12 3v12m0 0 5-5m-5 5-5-5M4 21h16'],
       shield: ['M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z'],
       lock: ['M5 11h14a1 1 0 0 1 1 1v8a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-8a1 1 0 0 1 1-1Z', 'M8 11V7a4 4 0 0 1 8 0v4'],
