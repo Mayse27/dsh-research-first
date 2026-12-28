@@ -1,0 +1,12 @@
+# Local-only config/secrets and runtime data never belong in this review repo.
+cordis.patch.local.yml
+.env
+.env.*
+*.db
+*.db-wal
+*.db-shm
+*.key
+node_modules/
+backups/
+exports/
+vault/

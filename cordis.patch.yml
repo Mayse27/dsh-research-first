@@ -1,0 +1,14 @@
+# Review copy only. Local paths and agentToken below are placeholders.
+# In a real installation, generate a local agent token with your own Core
+# (`add-agent`) and keep it out of git; never commit real tokens.
+- insert:
+    - id: personalai-dsh
+      name: '@local/personalai-dsh'
+      config:
+        corePath: 'C:\Users\<you>\AppData\Local\PersonalAI\personalai-core.exe'
+        vaultDir: 'C:\Users\<you>\AppData\Local\PersonalAI\vault'
+        exportDir: 'C:\Users\<you>\AppData\Local\PersonalAI\exports'
+        demo: false
+        autoRecall: true
+        recallBudget: 6000
+        agentToken: 'REPLACE_WITH_LOCAL_AGENT_TOKEN'

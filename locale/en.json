@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Personal AI Notebook",
+    "description": "Review memories your agent proposes, see what is confirmed, and export your local encrypted memory vault from Settings.",
+    "detail": "docs/DETAIL.md"
+  }
+}
