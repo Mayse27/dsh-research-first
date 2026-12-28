@@ -381,6 +381,66 @@ window.__ModuleLoader__.load({
  .pai-panel { padding:15px 14px; }
 }
 
+
+/* Memory Orbit identity: calm indigo, silver-white, and a restrained rose accent. */
+.pai-root {
+  --pai-blue: #756bd4;
+  --pai-green: var(--dsw-alias-state-success-primary, #23866d);
+  --pai-amber: var(--dsw-alias-state-warn-primary, #a96b20);
+  --pai-rose: var(--dsw-alias-state-error-primary, #c64d61);
+}
+.pai-hero {
+  border-color: color-mix(in srgb, #9188e8 25%, var(--pai-border));
+  background:
+    radial-gradient(ellipse at 8% 0%, color-mix(in srgb, #8c80e8 12%, transparent), transparent 58%),
+    radial-gradient(ellipse at 100% 100%, color-mix(in srgb, #f0a9c8 10%, transparent), transparent 52%),
+    var(--pai-layer);
+}
+.pai-hero::before {
+  background:
+    radial-gradient(300px 180px at 3% 0%, rgba(143,130,231,.13), transparent 72%),
+    radial-gradient(280px 180px at 100% 100%, rgba(241,170,202,.10), transparent 72%);
+}
+.pai-hero::after {
+  width: 190px; height: 190px; right: -68px; bottom: -108px;
+  border: 1px solid rgba(177,166,245,.18);
+  box-shadow: 0 0 0 13px rgba(177,166,245,.035), 0 0 0 28px rgba(177,166,245,.025);
+}
+.pai-logo {
+  border: 1px solid rgba(220,216,255,.22);
+  box-shadow: 0 8px 24px -12px rgba(75,64,147,.72), 0 0 0 4px rgba(133,121,220,.07);
+}
+.pai-eyebrow { color: #8177dc; }
+.pai-stat-icon.pai-bg-blue,
+.pai-stat-icon.pai-bg-violet,
+.pai-stat-icon.pai-bg-sky { color: #8278dc; background: rgba(130,120,220,.12); }
+.pai-stat-icon.pai-bg-green { color: var(--pai-green); }
+.pai-stat-icon.pai-bg-amber { color: var(--pai-amber); }
+.pai-stat-icon.pai-bg-rose { color: var(--pai-rose); }
+.pai-tab-active { color: var(--pai-blue); border-bottom-color: #a59bec; }
+.pai-tab-active .pai-tab-count { background: rgba(130,120,220,.14); }
+.pai-btn-primary { background: linear-gradient(135deg, #766bd5, #655bbd); }
+.pai-btn-primary:hover:not(:disabled) { filter: brightness(1.07); }
+.pai-search:focus-within { border-color: #8e84df; box-shadow: 0 0 0 3px rgba(130,120,220,.12); }
+.pai-empty-icon { color: #8278dc; background: rgba(130,120,220,.12); }
+.pai-cat-about,.pai-cat-work,.pai-cat-project,.pai-cat-recent,.pai-cat-none {
+  background: rgba(130,120,220,.09); color: var(--pai-text2);
+}
+.pai-badge-violet,.pai-bg-violet { color: #8278dc; }
+.pai-filter-chip.pai-filter-on {
+  background: rgba(130,120,220,.10);
+  border-color: rgba(130,120,220,.34);
+}
+.pai-card-blue::before { background: #8b80df; }
+.pai-card-amber::before { background: #d5a66e; }
+.pai-card-rose::before { background: #c96a83; }
+.pai-diff-new { background: rgba(72,151,124,.055); border-color: rgba(72,151,124,.18); }
+.pai-hero-meta { letter-spacing: .01em; }
+.pai-footer { color: var(--pai-text3); }
+@media (prefers-reduced-motion: reduce) {
+  .pai-stat:hover { transform: none; }
+}
+
 `;
 
     if (typeof document !== 'undefined' && !document.getElementById('pai-settings-style')) {
@@ -428,25 +488,29 @@ window.__ModuleLoader__.load({
       }, ...paths.map((d, i) => h('path', { key: i, d })));
     }
 
-    function WhaleMark() {
-      return h('svg', { viewBox: '0 0 64 64', 'aria-hidden': 'true' },
+    function MemoryOrbitMark() {
+      return h('svg', { viewBox: '0 0 64 64', 'aria-hidden': 'true', focusable: 'false' },
         h('defs', null,
-          h('linearGradient', { id: 'paiLogoOcean', x1: 8, y1: 4, x2: 58, y2: 62, gradientUnits: 'userSpaceOnUse' },
-            h('stop', { offset: 0, stopColor: '#12365e' }),
-            h('stop', { offset: 0.56, stopColor: '#1b6895' }),
-            h('stop', { offset: 1, stopColor: '#45aeb5' })),
-          h('linearGradient', { id: 'paiLogoWhale', x1: 12, y1: 16, x2: 45, y2: 49, gradientUnits: 'userSpaceOnUse' },
+          h('linearGradient', { id: 'paiOrbitBg', x1: 7, y1: 5, x2: 58, y2: 61, gradientUnits: 'userSpaceOnUse' },
+            h('stop', { offset: 0, stopColor: '#171a43' }),
+            h('stop', { offset: 0.58, stopColor: '#34336f' }),
+            h('stop', { offset: 1, stopColor: '#594b91' })),
+          h('linearGradient', { id: 'paiOrbitCore', x1: 21, y1: 18, x2: 44, y2: 47, gradientUnits: 'userSpaceOnUse' },
             h('stop', { offset: 0, stopColor: '#ffffff' }),
-            h('stop', { offset: 1, stopColor: '#d9f4f4' }))),
-        h('rect', { x: 2, y: 2, width: 60, height: 60, rx: 17, fill: 'url(#paiLogoOcean)' }),
-        h('path', { d: 'M11 33c1-8 8-14 18-14 7 0 12 3 16 8 3 4 7 5 11 3-1 6-5 10-11 11-4 1-7 0-10-2-3 6-9 10-16 10-5 0-9-2-12-5 3-2 5-5 4-11Z', fill: 'url(#paiLogoWhale)' }),
-        h('path', { d: 'M37 26c4-1 7-4 9-8 3 4 3 9 1 13-2 3-5 5-9 5 1-3 1-7-1-10Z', fill: '#b9e7ed' }),
-        h('path', { d: 'M20 38c5 3 11 3 16 0', fill: 'none', stroke: '#a7d9e1', strokeWidth: 1.7, strokeLinecap: 'round' }),
-        h('circle', { cx: 24.5, cy: 27.5, r: 1.7, fill: '#244d69' }),
-        h('path', { d: 'M43 13c1.3 1.5 2.1 2.8 1.7 4.2-.4 1.4-1.8 2.1-3.1 1.4-1.2-.6-1.5-2-.7-3.3L43 13Z', fill: '#ffb4c9' }),
-        h('circle', { cx: 17, cy: 15, r: 2, fill: '#d5f8f7', opacity: 0.9 }),
-        h('circle', { cx: 51, cy: 47, r: 2.3, fill: '#d5f8f7', opacity: 0.8 }),
-        h('circle', { cx: 56, cy: 41, r: 1.1, fill: '#ffffff', opacity: 0.8 }));
+            h('stop', { offset: 1, stopColor: '#d9d7ff' })),
+          h('filter', { id: 'paiOrbitGlow', x: '-80%', y: '-80%', width: '260%', height: '260%' },
+            h('feGaussianBlur', { stdDeviation: 2.2 }))),
+        h('rect', { x: 2, y: 2, width: 60, height: 60, rx: 17, fill: 'url(#paiOrbitBg)' }),
+        h('circle', { cx: 32, cy: 32, r: 19.5, fill: 'none', stroke: '#c8c2ff', strokeWidth: 1.15, opacity: 0.34 }),
+        h('ellipse', { cx: 32, cy: 32, rx: 24, ry: 10.5, transform: 'rotate(-38 32 32)', fill: 'none', stroke: '#e3dfff', strokeWidth: 1.65, opacity: 0.92 }),
+        h('ellipse', { cx: 32, cy: 32, rx: 24, ry: 10.5, transform: 'rotate(42 32 32)', fill: 'none', stroke: '#a9a3ed', strokeWidth: 1.1, opacity: 0.56 }),
+        h('circle', { cx: 32, cy: 32, r: 10.5, fill: '#c7c0ff', opacity: 0.22, filter: 'url(#paiOrbitGlow)' }),
+        h('path', { d: 'M32 21.5 40.5 26.4v11.2L32 42.5l-8.5-4.9V26.4L32 21.5Z', fill: 'url(#paiOrbitCore)', stroke: '#ffffff', strokeWidth: 0.8, strokeLinejoin: 'round' }),
+        h('path', { d: 'M27.3 28.2h9.4M27.3 31.7h9.4M27.3 35.2h6.2', fill: 'none', stroke: '#7770b9', strokeWidth: 1.45, strokeLinecap: 'round' }),
+        h('path', { d: 'm46.5 11.2 1.65 3.55 3.85.55-2.8 2.72.66 3.82-3.36-1.8-3.36 1.8.64-3.82-2.78-2.72 3.85-.55 1.65-3.55Z', fill: '#ffd0e0' }),
+        h('circle', { cx: 13.5, cy: 40.5, r: 2.15, fill: '#ffc3d8' }),
+        h('circle', { cx: 51.5, cy: 48.5, r: 1.55, fill: '#eeeaff' }),
+        h('circle', { cx: 15.5, cy: 16, r: 1.15, fill: '#ffffff', opacity: 0.9 }));
     }
 
     const KINDS = {
@@ -682,7 +746,7 @@ window.__ModuleLoader__.load({
       const ok = data && data.integrity && data.integrity.ok === true;
       return h('section', { className: 'pai-hero' },
         h('div', { className: 'pai-hero-main' },
-          h('div', { className: 'pai-logo' }, h(WhaleMark, null)),
+          h('div', { className: 'pai-logo' }, h(MemoryOrbitMark, null)),
           h('div', { style: { minWidth: 0 } },
             h('div', { className: 'pai-eyebrow' }, 'PERSONAL AI  ·  本地记忆'),
             h('h1', { className: 'pai-title' }, '小本本'),
@@ -1076,7 +1140,7 @@ window.__ModuleLoader__.load({
                 h(Icon, { name: 'trash', size: 14 }), '彻底删除')))) : null,
         h('footer', { className: 'pai-footer' },
           h(Icon, { name: 'sparkles', size: 12, strokeWidth: 1.7 }),
-          h('span', null, 'Personal AI · 小本本'), h('span', { className: 'pai-dot' }), h('span', null, '潮月替你守着，只在这台电脑上')));
+          h('span', null, 'Personal AI · 小本本'), h('span', { className: 'pai-dot' }), h('span', null, '记忆由你掌握，AI 只在授权范围内使用')));
     }
 
     function NotebookNavIcon({ size = 18, active = false } = {}) {
