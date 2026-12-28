@@ -432,15 +432,21 @@ window.__ModuleLoader__.load({
       return h('svg', { viewBox: '0 0 64 64', 'aria-hidden': 'true' },
         h('defs', null,
           h('linearGradient', { id: 'paiLogoOcean', x1: 8, y1: 4, x2: 58, y2: 62, gradientUnits: 'userSpaceOnUse' },
-            h('stop', { offset: 0, stopColor: '#0b2f6b' }), h('stop', { offset: 0.55, stopColor: '#1767c4' }), h('stop', { offset: 1, stopColor: '#35c7ee' }))),
-        h('rect', { width: 64, height: 64, rx: 18, fill: 'url(#paiLogoOcean)' }),
-        h('path', { d: 'M15 18c6-3 12-2 16 3 3 4 3 9 1 13-2 5-6 9-12 11-2-4-5-7-9-9 4-2 6-5 7-9 1-4 0-7-3-9Z', fill: '#eefcff' }),
-        h('path', { d: 'M42 27c4-1 8-4 10-8 1 6 0 11-3 14 2 4 2 9 1 13-2-5-5-8-10-10 2-3 3-6 2-9Z', fill: '#bfefff', opacity: 0.92 }),
-        h('circle', { cx: 29.5, cy: 25.5, r: 1.9, fill: '#0c3b7c' }),
-        h('path', { d: 'M21 20.5c2.5-2 5.5-2.2 7.6-.3', fill: 'none', stroke: '#35c7ee', strokeWidth: 2, strokeLinecap: 'round', opacity: 0.85 }),
-        h('path', { d: 'M46 15.5c1.2 1.4 2.1 2.8 1.7 4.3-.4 1.4-1.8 2.1-3.1 1.4-1.2-.6-1.5-2-.7-3.3l2.1-2.4Z', fill: '#ff9dbd' }),
-        h('circle', { cx: 16.5, cy: 49.5, r: 2.2, fill: '#8fe6ff', opacity: 0.8 }),
-        h('circle', { cx: 25, cy: 52, r: 1.3, fill: '#d9f7ff', opacity: 0.75 }));
+            h('stop', { offset: 0, stopColor: '#12365e' }),
+            h('stop', { offset: 0.56, stopColor: '#1b6895' }),
+            h('stop', { offset: 1, stopColor: '#45aeb5' })),
+          h('linearGradient', { id: 'paiLogoWhale', x1: 12, y1: 16, x2: 45, y2: 49, gradientUnits: 'userSpaceOnUse' },
+            h('stop', { offset: 0, stopColor: '#ffffff' }),
+            h('stop', { offset: 1, stopColor: '#d9f4f4' }))),
+        h('rect', { x: 2, y: 2, width: 60, height: 60, rx: 17, fill: 'url(#paiLogoOcean)' }),
+        h('path', { d: 'M11 33c1-8 8-14 18-14 7 0 12 3 16 8 3 4 7 5 11 3-1 6-5 10-11 11-4 1-7 0-10-2-3 6-9 10-16 10-5 0-9-2-12-5 3-2 5-5 4-11Z', fill: 'url(#paiLogoWhale)' }),
+        h('path', { d: 'M37 26c4-1 7-4 9-8 3 4 3 9 1 13-2 3-5 5-9 5 1-3 1-7-1-10Z', fill: '#b9e7ed' }),
+        h('path', { d: 'M20 38c5 3 11 3 16 0', fill: 'none', stroke: '#a7d9e1', strokeWidth: 1.7, strokeLinecap: 'round' }),
+        h('circle', { cx: 24.5, cy: 27.5, r: 1.7, fill: '#244d69' }),
+        h('path', { d: 'M43 13c1.3 1.5 2.1 2.8 1.7 4.2-.4 1.4-1.8 2.1-3.1 1.4-1.2-.6-1.5-2-.7-3.3L43 13Z', fill: '#ffb4c9' }),
+        h('circle', { cx: 17, cy: 15, r: 2, fill: '#d5f8f7', opacity: 0.9 }),
+        h('circle', { cx: 51, cy: 47, r: 2.3, fill: '#d5f8f7', opacity: 0.8 }),
+        h('circle', { cx: 56, cy: 41, r: 1.1, fill: '#ffffff', opacity: 0.8 }));
     }
 
     const KINDS = {
