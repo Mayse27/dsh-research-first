@@ -1079,6 +1079,28 @@ window.__ModuleLoader__.load({
           h('span', null, 'Personal AI · 小本本'), h('span', { className: 'pai-dot' }), h('span', null, '潮月替你守着，只在这台电脑上')));
     }
 
+    function NotebookNavIcon({ size = 18, active = false } = {}) {
+      return h('svg', {
+        width: size,
+        height: size,
+        viewBox: '0 0 24 24',
+        fill: 'none',
+        stroke: 'currentColor',
+        strokeWidth: 1.7,
+        strokeLinecap: 'round',
+        strokeLinejoin: 'round',
+        'aria-hidden': 'true',
+        focusable: 'false',
+        style: { display: 'block', flex: 'none', opacity: active ? 1 : 0.82 },
+      },
+        // A compact open notebook, recognizable at the settings sidebar's 16px size.
+        h('path', { d: 'M5 5.25A2.25 2.25 0 0 1 7.25 3H18v16H7.25A2.25 2.25 0 0 1 5 16.75v-11.5Z' }),
+        h('path', { d: 'M5 6.5H3.75v10.75A2.25 2.25 0 0 0 6 19.5h12' }),
+        h('path', { d: 'M8 7h6.5M8 10.5h6.5' }),
+        h('path', { d: 'm17.2 2.5.8 1.65 1.8.25-1.3 1.25.3 1.8-1.6-.85-1.6.85.3-1.8-1.3-1.25 1.8-.25.8-1.65Z', fill: 'currentColor', stroke: 'none' })
+      );
+    }
+
     return {
       inject: ['slots'],
       apply(ctx) {
@@ -1088,6 +1110,12 @@ window.__ModuleLoader__.load({
           order: 60,
           label: '小本本',
         }, App));
+        // DSH 0.2.2+ provides the native keyed settings icon slot.
+        // Match the id of the settings.section contribution above.
+        ctx.slots.inject('settings.section.icon', () => ctx.slots.register({
+          name: 'settings.section.icon',
+          id: 'personalai-notebook',
+        }, NotebookNavIcon));
       },
     };
   },
